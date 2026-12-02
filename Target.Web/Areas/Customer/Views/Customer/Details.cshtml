@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Clientes";
+}
+
+<h2>@Model.Nome</h2>
+
+<h3>Produtos</h3>
+
+@foreach (var product in Model.Product)
+{
+    <p>
+        @product.Name - @product.Price.ToString("C")
+    </p>
+}

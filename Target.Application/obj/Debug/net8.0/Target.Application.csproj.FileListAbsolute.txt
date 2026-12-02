@@ -1,0 +1,15 @@
+/Users/felipesantos/AspNetMvc/Target/Target.Application/bin/Debug/net8.0/Target.Application.deps.json
+/Users/felipesantos/AspNetMvc/Target/Target.Application/bin/Debug/net8.0/Target.Application.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Application/bin/Debug/net8.0/Target.Application.pdb
+/Users/felipesantos/AspNetMvc/Target/Target.Application/bin/Debug/net8.0/Target.Domain.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Application/bin/Debug/net8.0/Target.Domain.pdb
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.csproj.AssemblyReference.cache
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.AssemblyInfoInputs.cache
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.AssemblyInfo.cs
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.csproj.CoreCompileInputs.cache
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.A.43645C3D.Up2Date
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/refint/Target.Application.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.pdb
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/ref/Target.Application.dll
