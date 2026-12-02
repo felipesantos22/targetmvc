@@ -13,3 +13,4 @@
 /Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/refint/Target.Application.dll
 /Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.pdb
 /Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/ref/Target.Application.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Application/obj/Debug/net8.0/Target.Application.sourcelink.json

@@ -125,3 +125,4 @@
 /Users/felipesantos/AspNetMvc/Target/Target.Web/obj/Debug/net8.0/Target.Web.pdb
 /Users/felipesantos/AspNetMvc/Target/Target.Web/obj/Debug/net8.0/Target.Web.genruntimeconfig.cache
 /Users/felipesantos/AspNetMvc/Target/Target.Web/obj/Debug/net8.0/ref/Target.Web.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Web/obj/Debug/net8.0/Target.Web.sourcelink.json

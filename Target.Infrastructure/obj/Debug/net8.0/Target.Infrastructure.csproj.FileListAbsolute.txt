@@ -16,3 +16,4 @@
 /Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/obj/Debug/net8.0/Target.Infrastructure.pdb
 /Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/obj/Debug/net8.0/Target.Infrastructure.genruntimeconfig.cache
 /Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/obj/Debug/net8.0/ref/Target.Infrastructure.dll
+/Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/obj/Debug/net8.0/Target.Infrastructure.sourcelink.json

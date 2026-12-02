@@ -10,3 +10,4 @@
 /Users/felipesantos/AspNetMvc/Target/Target.Domain/obj/Debug/net8.0/Target.Domain.pdb
 /Users/felipesantos/AspNetMvc/Target/Target.Domain/obj/Debug/net8.0/ref/Target.Domain.dll
 /Users/felipesantos/AspNetMvc/Target/Target.Domain/obj/Debug/net8.0/Target.D.8BCA450A.Up2Date
+/Users/felipesantos/AspNetMvc/Target/Target.Domain/obj/Debug/net8.0/Target.Domain.sourcelink.json

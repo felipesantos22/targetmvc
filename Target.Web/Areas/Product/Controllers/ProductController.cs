@@ -14,7 +14,7 @@ public class ProductController : Controller
         _productService = productService;
     }
 
-    // GET: Product/Product
+   
     public async Task<IActionResult> Index()
     {
         var products = await _productService.GetAllAsync();
@@ -22,7 +22,7 @@ public class ProductController : Controller
         return View(products);
     }
 
-    // GET: Product/Product/Details/5
+    
     public async Task<IActionResult> Details(int id)
     {
         var product = await _productService.GetByIdAsync(id);
@@ -33,13 +33,13 @@ public class ProductController : Controller
         return View(product);
     }
 
-    // GET: Product/Product/Create
+    
     public IActionResult Create()
     {
         return View();
     }
 
-    // POST: Product/Product/Create
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(ProductEntitie product)
@@ -52,7 +52,7 @@ public class ProductController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // GET: Product/Product/Edit/5
+    
     public async Task<IActionResult> Edit(int id)
     {
         var product = await _productService.GetByIdAsync(id);
@@ -63,7 +63,7 @@ public class ProductController : Controller
         return View(product);
     }
 
-    // POST: Product/Product/Edit/5
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit(ProductEntitie product)
@@ -76,7 +76,7 @@ public class ProductController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // POST: Product/Product/Delete/5
+    
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Delete(int id)
