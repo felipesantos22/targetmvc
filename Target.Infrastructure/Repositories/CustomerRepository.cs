@@ -16,21 +16,33 @@ public class CustomerRepository : ICustomerRepository
 
     public async Task<CustomerEntitie?> GetByIdAsync(int id)
     {
-        return await _context.Customers
-            .Include(c => c.Product)
-            .FirstOrDefaultAsync(c => c.Id == id);
+        return await _context.Customers.FindAsync(id);
     }
 
     public async Task<IEnumerable<CustomerEntitie>> GetAllAsync()
     {
-        return await _context.Customers
-            .Include(c => c.Product)
-            .ToListAsync();
+        return await _context.Customers.ToListAsync();
     }
 
-    public async Task AddCustomerAsync(CustomerEntitie customerEntitie)
+    public async Task AddAsync(CustomerEntitie customerEntitie)
     {
         await _context.Customers.AddAsync(customerEntitie);
+    }
+
+    public Task UpdateAsync(CustomerEntitie customerEntitie)
+    {
+        _context.Customers.Update(customerEntitie);
+        return Task.CompletedTask;
+    }
+
+    public async Task DeleteAsync(int id)
+    {
+        var customer = await GetByIdAsync(id);
+
+        if (customer != null)
+        {
+            _context.Customers.Remove(customer);
+        }
     }
 
     public async Task SaveChangesAsync()

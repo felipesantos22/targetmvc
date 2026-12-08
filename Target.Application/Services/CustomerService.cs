@@ -5,82 +5,53 @@ namespace Target.Application.Services;
 
 public class CustomerService : ICustomerService
 {
-    private readonly ICustomerRepository _customerRepository;
-    private readonly IProductRepository _productRepository;
+    private readonly ICustomerRepository _repository;
 
-    public CustomerService(
-        ICustomerRepository customerRepository,
-        IProductRepository productRepository)
+    public CustomerService(ICustomerRepository repository)
     {
-        _customerRepository = customerRepository;
-        _productRepository = productRepository;
+        _repository = repository;
     }
 
     public async Task<CustomerEntitie?> GetByIdAsync(int id)
     {
-        return await _customerRepository.GetByIdAsync(id);
+        return await _repository.GetByIdAsync(id);
     }
 
     public async Task<IEnumerable<CustomerEntitie>> GetAllAsync()
     {
-        return await _customerRepository.GetAllAsync();
-    }
-
-    public async Task<IEnumerable<CustomerEntitie>> SearchAsync(string search)
-    {
-        throw new NotImplementedException();
+        return await _repository.GetAllAsync();
     }
 
     public async Task AddAsync(CustomerEntitie customerEntitie)
     {
-        throw new NotImplementedException();
+        if (string.IsNullOrWhiteSpace(customerEntitie.Name))
+            throw new Exception("Customer name is required.");
+
+        await _repository.AddAsync(customerEntitie);
+        await _repository.SaveChangesAsync();
     }
 
     public async Task UpdateAsync(CustomerEntitie customerEntitie)
     {
-        throw new NotImplementedException();
+        var existingCustomerEntitie = await _repository.GetByIdAsync(customerEntitie.Id);
+
+        if (existingCustomerEntitie == null)
+            throw new Exception("Customer not found.");
+
+        existingCustomerEntitie.Name = customerEntitie.Name;
+
+        await _repository.UpdateAsync(existingCustomerEntitie);
+        await _repository.SaveChangesAsync();
     }
 
     public async Task DeleteAsync(int id)
     {
-        throw new NotImplementedException();
-    }
+        var customerEntitie = await _repository.GetByIdAsync(id);
 
-    public async Task<bool> ExistsAsync(int id)
-    {
-        throw new NotImplementedException();
-    }
+        if (customerEntitie == null)
+            throw new Exception("Product not found.");
 
-    public async Task<bool> EmailExistsAsync(string email)
-    {
-        throw new NotImplementedException();
-    }
-
-    public async Task AddProductAsync(
-        int customerId,
-        int productId)
-    {
-        var customer = await _customerRepository.GetByIdAsync(customerId);
-        var product = await _productRepository.GetByIdAsync(productId);
-
-        if (customer == null)
-            throw new Exception("Cliente não encontrado.");
-
-        if (product == null)
-            throw new Exception("Produto não encontrado.");
-
-        customer.Product.Add(product);
-
-        await _customerRepository.SaveChangesAsync();
-    }
-
-    public async Task RemoveProductAsync(int customerId, int productId)
-    {
-        throw new NotImplementedException();
-    }
-
-    public async Task<IEnumerable<ProductEntitie>> GetProductsAsync(int customerId)
-    {
-        throw new NotImplementedException();
+        await _repository.DeleteAsync(id);
+        await _repository.SaveChangesAsync();
     }
 }

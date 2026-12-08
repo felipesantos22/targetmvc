@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Target.Application.Services;
+using Target.Domain.Entities;
 
 namespace Target.Web.Areas.Customer.Controllers;
 
@@ -13,11 +14,13 @@ public class CustomerController : Controller
         _customerService = customerService;
     }
 
-    
-    public IActionResult Index()
+    public async Task<IActionResult> Index()
     {
-        return View();
+        var customer = await _customerService.GetAllAsync();
+
+        return View(customer);
     }
+
 
     public async Task<IActionResult> Details(int id)
     {
@@ -27,5 +30,58 @@ public class CustomerController : Controller
             return NotFound();
 
         return View(customer);
+    }
+
+
+    public IActionResult Create()
+    {
+        return View();
+    }
+
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Create(CustomerEntitie customerEntitie)
+    {
+        if (!ModelState.IsValid)
+            return View(customerEntitie);
+
+        await _customerService.AddAsync(customerEntitie);
+
+        return RedirectToAction(nameof(Index));
+    }
+
+
+    public async Task<IActionResult> Edit(int id)
+    {
+        var customer = await _customerService.GetByIdAsync(id);
+
+        if (customer == null)
+            return NotFound();
+
+        return View(customer);
+    }
+
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Edit(CustomerEntitie customerEntitie)
+    {
+        if (!ModelState.IsValid)
+            return View(customerEntitie);
+
+        await _customerService.UpdateAsync(customerEntitie);
+
+        return RedirectToAction(nameof(Index));
+    }
+
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Delete(int id)
+    {
+        await _customerService.DeleteAsync(id);
+
+        return RedirectToAction(nameof(Index));
     }
 }
