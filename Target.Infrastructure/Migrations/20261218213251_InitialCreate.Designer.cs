@@ -11,7 +11,7 @@ using Target.Infrastructure.Data.AppDbContext;
 namespace Target.Infrastructure.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261202110732_InitialCreate")]
+    [Migration("20261218213251_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />

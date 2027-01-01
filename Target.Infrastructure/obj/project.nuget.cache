@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "AnKmvdZaUr0=",
+  "dgSpecHash": "YgNit6xS5DE=",
   "success": true,
   "projectFilePath": "/Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/Target.Infrastructure.csproj",
   "expectedPackageFiles": [
@@ -44,5 +44,15 @@
     "/Users/felipesantos/.nuget/packages/system.text.encoding.codepages/6.0.0/system.text.encoding.codepages.6.0.0.nupkg.sha512",
     "/Users/felipesantos/.nuget/packages/system.threading.channels/6.0.0/system.threading.channels.6.0.0.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Access to the path '/Users/felipesantos/.local/share/NuGet/http-cache/670c1461c29885f9aa22c281d8b7da90845b38e4$ps:_api.nuget.org_v3_index.json/vuln_index.dat-new' is denied.",
+      "projectPath": "/Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/Target.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/felipesantos/AspNetMvc/Target/Target.Infrastructure/Target.Infrastructure.csproj",
+      "targetGraphs": []
+    }
+  ]
 }
