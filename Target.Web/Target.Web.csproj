@@ -24,4 +24,11 @@
       </PackageReference>
     </ItemGroup>
 
+    <ItemGroup>
+      <_ContentIncludedByDefault Remove="Areas\Product\Views\Customer\Create.cshtml" />
+      <_ContentIncludedByDefault Remove="Areas\Product\Views\Customer\Details.cshtml" />
+      <_ContentIncludedByDefault Remove="Areas\Product\Views\Customer\Edit.cshtml" />
+      <_ContentIncludedByDefault Remove="Areas\Product\Views\Customer\Index.cshtml" />
+    </ItemGroup>
+
 </Project>
